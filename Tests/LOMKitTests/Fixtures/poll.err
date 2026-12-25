@@ -1,0 +1,299 @@
+Loading IANA PEN Registry...
+Using best available cipher suite 3
+
+Get HPM.x Capabilities request failed, compcode = d4
+Running Get VSO Capabilities my_addr 0x20, transit 0, target 0x20
+Invalid completion code received: Insufficient privilege level
+Discovered IPMB address 0x0
+RAW REQ (channel=0x0 netfn=0x0 lun=0x0 cmd=0x1 data_len=0)
+RAW RSP (3 bytes)
+RAW REQ (channel=0x0 netfn=0x6 lun=0x0 cmd=0x1 data_len=0)
+RAW RSP (15 bytes)
+RAW REQ (channel=0x0 netfn=0xa lun=0x0 cmd=0x20 data_len=0)
+RAW RSP (14 bytes)
+RAW REQ (channel=0x0 netfn=0xa lun=0x0 cmd=0x48 data_len=0)
+RAW RSP (4 bytes)
+RAW REQ (channel=0x0 netfn=0x4 lun=0x0 cmd=0x2d data_len=1)
+RAW REQUEST (1 bytes)
+ 0a
+RAW RSP (3 bytes)
+RAW REQ (channel=0x0 netfn=0x4 lun=0x0 cmd=0x2d data_len=1)
+RAW REQUEST (1 bytes)
+ 0b
+RAW RSP (3 bytes)
+RAW REQ (channel=0x0 netfn=0x4 lun=0x0 cmd=0x2d data_len=1)
+RAW REQUEST (1 bytes)
+ 0d
+RAW RSP (3 bytes)
+RAW REQ (channel=0x0 netfn=0x4 lun=0x0 cmd=0x2d data_len=1)
+RAW REQUEST (1 bytes)
+ 0e
+RAW RSP (3 bytes)
+RAW REQ (channel=0x0 netfn=0x4 lun=0x0 cmd=0x2d data_len=1)
+RAW REQUEST (1 bytes)
+ 10
+RAW RSP (3 bytes)
+RAW REQ (channel=0x0 netfn=0x4 lun=0x0 cmd=0x2d data_len=1)
+RAW REQUEST (1 bytes)
+ 11
+RAW RSP (3 bytes)
+RAW REQ (channel=0x0 netfn=0x4 lun=0x0 cmd=0x2d data_len=1)
+RAW REQUEST (1 bytes)
+ 12
+RAW RSP (3 bytes)
+RAW REQ (channel=0x0 netfn=0x4 lun=0x0 cmd=0x2d data_len=1)
+RAW REQUEST (1 bytes)
+ 13
+RAW RSP (3 bytes)
+RAW REQ (channel=0x0 netfn=0x4 lun=0x0 cmd=0x2d data_len=1)
+RAW REQUEST (1 bytes)
+ 14
+RAW RSP (3 bytes)
+RAW REQ (channel=0x0 netfn=0x4 lun=0x0 cmd=0x2d data_len=1)
+RAW REQUEST (1 bytes)
+ 15
+RAW RSP (3 bytes)
+RAW REQ (channel=0x0 netfn=0x4 lun=0x0 cmd=0x2d data_len=1)
+RAW REQUEST (1 bytes)
+ 16
+RAW RSP (3 bytes)
+RAW REQ (channel=0x0 netfn=0x4 lun=0x0 cmd=0x2d data_len=1)
+RAW REQUEST (1 bytes)
+ 17
+RAW RSP (3 bytes)
+RAW REQ (channel=0x0 netfn=0x4 lun=0x0 cmd=0x2d data_len=1)
+RAW REQUEST (1 bytes)
+ 18
+RAW RSP (3 bytes)
+RAW REQ (channel=0x0 netfn=0x4 lun=0x0 cmd=0x2d data_len=1)
+RAW REQUEST (1 bytes)
+ 19
+RAW RSP (3 bytes)
+RAW REQ (channel=0x0 netfn=0x4 lun=0x0 cmd=0x2d data_len=1)
+RAW REQUEST (1 bytes)
+ 20
+RAW RSP (3 bytes)
+RAW REQ (channel=0x0 netfn=0x4 lun=0x0 cmd=0x2d data_len=1)
+RAW REQUEST (1 bytes)
+ 21
+RAW RSP (3 bytes)
+RAW REQ (channel=0x0 netfn=0x4 lun=0x0 cmd=0x2d data_len=1)
+RAW REQUEST (1 bytes)
+ 22
+RAW RSP (3 bytes)
+RAW REQ (channel=0x0 netfn=0x4 lun=0x0 cmd=0x2d data_len=1)
+RAW REQUEST (1 bytes)
+ 23
+RAW RSP (3 bytes)
+RAW REQ (channel=0x0 netfn=0x4 lun=0x0 cmd=0x2d data_len=1)
+RAW REQUEST (1 bytes)
+ 24
+RAW RSP (3 bytes)
+RAW REQ (channel=0x0 netfn=0x4 lun=0x0 cmd=0x2d data_len=1)
+RAW REQUEST (1 bytes)
+ 25
+RAW RSP (3 bytes)
+RAW REQ (channel=0x0 netfn=0x4 lun=0x0 cmd=0x2d data_len=1)
+RAW REQUEST (1 bytes)
+ 26
+RAW RSP (3 bytes)
+RAW REQ (channel=0x0 netfn=0x4 lun=0x0 cmd=0x2d data_len=1)
+RAW REQUEST (1 bytes)
+ 27
+RAW RSP (3 bytes)
+RAW REQ (channel=0x0 netfn=0x4 lun=0x0 cmd=0x2d data_len=1)
+RAW REQUEST (1 bytes)
+ 28
+RAW RSP (3 bytes)
+RAW REQ (channel=0x0 netfn=0x4 lun=0x0 cmd=0x2d data_len=1)
+RAW REQUEST (1 bytes)
+ 29
+RAW RSP (3 bytes)
+RAW REQ (channel=0x0 netfn=0x4 lun=0x0 cmd=0x2d data_len=1)
+RAW REQUEST (1 bytes)
+ 2a
+RAW RSP (3 bytes)
+RAW REQ (channel=0x0 netfn=0x4 lun=0x0 cmd=0x2d data_len=1)
+RAW REQUEST (1 bytes)
+ 2b
+RAW RSP (3 bytes)
+RAW REQ (channel=0x0 netfn=0x4 lun=0x0 cmd=0x2d data_len=1)
+RAW REQUEST (1 bytes)
+ 2c
+RAW RSP (3 bytes)
+RAW REQ (channel=0x0 netfn=0x4 lun=0x0 cmd=0x2d data_len=1)
+RAW REQUEST (1 bytes)
+ 2d
+RAW RSP (3 bytes)
+RAW REQ (channel=0x0 netfn=0x4 lun=0x0 cmd=0x2d data_len=1)
+RAW REQUEST (1 bytes)
+ 2e
+RAW RSP (3 bytes)
+RAW REQ (channel=0x0 netfn=0x4 lun=0x0 cmd=0x2d data_len=1)
+RAW REQUEST (1 bytes)
+ 2f
+RAW RSP (3 bytes)
+RAW REQ (channel=0x0 netfn=0x4 lun=0x0 cmd=0x2d data_len=1)
+RAW REQUEST (1 bytes)
+ 30
+RAW RSP (3 bytes)
+RAW REQ (channel=0x0 netfn=0x4 lun=0x0 cmd=0x2d data_len=1)
+RAW REQUEST (1 bytes)
+ 31
+RAW RSP (3 bytes)
+RAW REQ (channel=0x0 netfn=0x4 lun=0x0 cmd=0x2d data_len=1)
+RAW REQUEST (1 bytes)
+ 32
+RAW RSP (3 bytes)
+RAW REQ (channel=0x0 netfn=0x4 lun=0x0 cmd=0x2d data_len=1)
+RAW REQUEST (1 bytes)
+ 33
+RAW RSP (3 bytes)
+RAW REQ (channel=0x0 netfn=0x4 lun=0x0 cmd=0x2d data_len=1)
+RAW REQUEST (1 bytes)
+ 34
+RAW RSP (3 bytes)
+RAW REQ (channel=0x0 netfn=0x4 lun=0x0 cmd=0x2d data_len=1)
+RAW REQUEST (1 bytes)
+ 35
+RAW RSP (3 bytes)
+RAW REQ (channel=0x0 netfn=0x4 lun=0x0 cmd=0x2d data_len=1)
+RAW REQUEST (1 bytes)
+ 36
+RAW RSP (3 bytes)
+RAW REQ (channel=0x0 netfn=0x4 lun=0x0 cmd=0x2d data_len=1)
+RAW REQUEST (1 bytes)
+ 37
+RAW RSP (3 bytes)
+RAW REQ (channel=0x0 netfn=0x4 lun=0x0 cmd=0x2d data_len=1)
+RAW REQUEST (1 bytes)
+ 38
+RAW RSP (3 bytes)
+RAW REQ (channel=0x0 netfn=0x4 lun=0x0 cmd=0x2d data_len=1)
+RAW REQUEST (1 bytes)
+ 39
+RAW RSP (3 bytes)
+RAW REQ (channel=0x0 netfn=0x4 lun=0x0 cmd=0x2d data_len=1)
+RAW REQUEST (1 bytes)
+ 3a
+RAW RSP (3 bytes)
+RAW REQ (channel=0x0 netfn=0x4 lun=0x0 cmd=0x2d data_len=1)
+RAW REQUEST (1 bytes)
+ 3b
+RAW RSP (3 bytes)
+RAW REQ (channel=0x0 netfn=0x4 lun=0x0 cmd=0x2d data_len=1)
+RAW REQUEST (1 bytes)
+ 3d
+RAW RSP (3 bytes)
+RAW REQ (channel=0x0 netfn=0x4 lun=0x0 cmd=0x2d data_len=1)
+RAW REQUEST (1 bytes)
+ 3e
+RAW RSP (3 bytes)
+RAW REQ (channel=0x0 netfn=0x4 lun=0x0 cmd=0x2d data_len=1)
+RAW REQUEST (1 bytes)
+ 3f
+RAW RSP (3 bytes)
+RAW REQ (channel=0x0 netfn=0x4 lun=0x0 cmd=0x2d data_len=1)
+RAW REQUEST (1 bytes)
+ 40
+RAW RSP (3 bytes)
+RAW REQ (channel=0x0 netfn=0x4 lun=0x0 cmd=0x2d data_len=1)
+RAW REQUEST (1 bytes)
+ 41
+RAW RSP (3 bytes)
+RAW REQ (channel=0x0 netfn=0x4 lun=0x0 cmd=0x2d data_len=1)
+RAW REQUEST (1 bytes)
+ 42
+RAW RSP (3 bytes)
+RAW REQ (channel=0x0 netfn=0x4 lun=0x0 cmd=0x2d data_len=1)
+RAW REQUEST (1 bytes)
+ 43
+RAW RSP (3 bytes)
+RAW REQ (channel=0x0 netfn=0x4 lun=0x0 cmd=0x2d data_len=1)
+RAW REQUEST (1 bytes)
+ 44
+RAW RSP (3 bytes)
+RAW REQ (channel=0x0 netfn=0x4 lun=0x0 cmd=0x2d data_len=1)
+RAW REQUEST (1 bytes)
+ 45
+RAW RSP (3 bytes)
+RAW REQ (channel=0x0 netfn=0x4 lun=0x0 cmd=0x2d data_len=1)
+RAW REQUEST (1 bytes)
+ 46
+RAW RSP (3 bytes)
+RAW REQ (channel=0x0 netfn=0x4 lun=0x0 cmd=0x2d data_len=1)
+RAW REQUEST (1 bytes)
+ 47
+RAW RSP (3 bytes)
+RAW REQ (channel=0x0 netfn=0x4 lun=0x0 cmd=0x2d data_len=1)
+RAW REQUEST (1 bytes)
+ 48
+RAW RSP (3 bytes)
+RAW REQ (channel=0x0 netfn=0x4 lun=0x0 cmd=0x2d data_len=1)
+RAW REQUEST (1 bytes)
+ 49
+RAW RSP (3 bytes)
+RAW REQ (channel=0x0 netfn=0x4 lun=0x0 cmd=0x2d data_len=1)
+RAW REQUEST (1 bytes)
+ 4a
+RAW RSP (3 bytes)
+RAW REQ (channel=0x0 netfn=0x4 lun=0x0 cmd=0x2d data_len=1)
+RAW REQUEST (1 bytes)
+ 4b
+RAW RSP (3 bytes)
+RAW REQ (channel=0x0 netfn=0x4 lun=0x0 cmd=0x2d data_len=1)
+RAW REQUEST (1 bytes)
+ 4c
+RAW RSP (3 bytes)
+RAW REQ (channel=0x0 netfn=0x4 lun=0x0 cmd=0x2d data_len=1)
+RAW REQUEST (1 bytes)
+ 58
+RAW RSP (3 bytes)
+RAW REQ (channel=0x0 netfn=0x4 lun=0x0 cmd=0x2d data_len=1)
+RAW REQUEST (1 bytes)
+ 60
+RAW RSP (3 bytes)
+RAW REQ (channel=0x0 netfn=0x4 lun=0x0 cmd=0x2d data_len=1)
+RAW REQUEST (1 bytes)
+ 61
+RAW RSP (3 bytes)
+RAW REQ (channel=0x0 netfn=0x4 lun=0x0 cmd=0x2d data_len=1)
+RAW REQUEST (1 bytes)
+ 59
+RAW RSP (3 bytes)
+RAW REQ (channel=0x0 netfn=0x4 lun=0x0 cmd=0x2d data_len=1)
+RAW REQUEST (1 bytes)
+ 63
+RAW RSP (3 bytes)
+RAW REQ (channel=0x0 netfn=0x4 lun=0x0 cmd=0x2d data_len=1)
+RAW REQUEST (1 bytes)
+ 64
+RAW RSP (3 bytes)
+RAW REQ (channel=0x0 netfn=0x4 lun=0x0 cmd=0x2d data_len=1)
+RAW REQUEST (1 bytes)
+ 65
+RAW RSP (3 bytes)
+RAW REQ (channel=0x0 netfn=0x4 lun=0x0 cmd=0x2d data_len=1)
+RAW REQUEST (1 bytes)
+ 66
+RAW RSP (3 bytes)
+RAW REQ (channel=0x0 netfn=0x4 lun=0x0 cmd=0x2d data_len=1)
+RAW REQUEST (1 bytes)
+ 67
+RAW RSP (3 bytes)
+RAW REQ (channel=0x0 netfn=0x4 lun=0x0 cmd=0x2d data_len=1)
+RAW REQUEST (1 bytes)
+ 68
+RAW RSP (3 bytes)
+RAW REQ (channel=0x0 netfn=0x4 lun=0x0 cmd=0x2d data_len=1)
+RAW REQUEST (1 bytes)
+ 69
+RAW RSP (3 bytes)
+RAW REQ (channel=0x0 netfn=0x4 lun=0x0 cmd=0x2d data_len=1)
+RAW REQUEST (1 bytes)
+ 71
+RAW RSP (4 bytes)
+RAW REQ (channel=0x0 netfn=0x4 lun=0x0 cmd=0x2d data_len=1)
+RAW REQUEST (1 bytes)
+ 72
+RAW RSP (4 bytes)

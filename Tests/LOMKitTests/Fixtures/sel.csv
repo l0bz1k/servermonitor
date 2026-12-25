@@ -1,0 +1,198 @@
+18,04/15/11,12:48:17 UTC,Power Supply PS1 Status,Presence detected,Asserted
+30,03/03/12,20:14:19 UTC,Platform Security Platform Scrty,Front Panel Lockout violation attempted,Asserted
+48,03/03/12,20:20:02 UTC,Platform Security Platform Scrty,Front Panel Lockout violation attempted,Deasserted
+60,05/13/12,17:28:55 UTC,Power Supply PS1 Status,Presence detected,Asserted
+78,05/13/12,22:49:48 UTC,Power Supply PS1 Status,Presence detected,Asserted
+90,06/17/12,12:53:02 UTC,Fan Fan 6 Out,Lower Non-critical going low ,Deasserted,Reading 3968 > Threshold 2944 RPM
+a8,10/24/12,12:21:35 UTC,Power Supply PS1 Status,Presence detected,Asserted
+c0,11/18/13,10:55:35 UTC,Voltage Main 5V,Lower Non-critical going low ,Asserted,Reading 4.03 < Threshold 4.47 Volts
+d8,11/18/13,10:55:40 UTC,Voltage Main 5V,Lower Non-critical going low ,Deasserted,Reading 4.98 > Threshold 4.47 Volts
+f0,02/12/16,18:08:38 UTC,Power Supply PS1 Status,Presence detected,Asserted
+108,01/19/17,03:59:41 UTC,Voltage Main 3.3V,Upper Non-critical going high,Deasserted,Reading 3.59 < Threshold 3.65 Volts
+120,06/22/16,20:08:44 UTC,Voltage PSU2 5V STBY,Lower Non-critical going low ,Asserted,Reading 4.35 < Threshold 4.41 Volts
+138,06/22/16,20:08:51 UTC,Voltage PSU2 5V STBY,Lower Non-critical going low ,Deasserted,Reading 4.72 > Threshold 4.41 Volts
+150,08/01/16,04:44:45 UTC,Voltage PSU2 12V,Lower Non-critical going low ,Asserted,Reading 10.52 < Threshold 10.71 Volts
+168,08/01/16,04:44:52 UTC,Voltage PSU2 12V,Lower Non-critical going low ,Deasserted,Reading 11.34 > Threshold 10.71 Volts
+180,08/10/16,02:02:30 UTC,Voltage PSU2 5V STBY,Lower Non-critical going low ,Asserted,Reading 4.35 < Threshold 4.41 Volts
+198,08/10/16,02:02:37 UTC,Voltage PSU2 5V STBY,Lower Non-critical going low ,Deasserted,Reading 4.72 > Threshold 4.41 Volts
+1b0,08/16/16,23:05:52 UTC,Voltage PSU2 5V STBY,Lower Non-critical going low ,Asserted,Reading 4.35 < Threshold 4.41 Volts
+1c8,08/16/16,23:05:59 UTC,Voltage PSU2 5V STBY,Lower Non-critical going low ,Deasserted,Reading 4.72 > Threshold 4.41 Volts
+1e0,09/14/16,12:08:07 UTC,Voltage PSU2 5V STBY,Lower Non-critical going low ,Deasserted,Reading 4.72 > Threshold 4.41 Volts
+1f8,09/22/16,05:55:18 UTC,Voltage Main 3.3V,Lower Non-critical going low ,Asserted,Reading 2.96 < Threshold 2.96 Volts
+210,09/22/16,05:55:23 UTC,Voltage Main 3.3V,Lower Non-critical going low ,Deasserted,Reading 3.28 > Threshold 2.96 Volts
+228,10/02/16,10:17:28 UTC,Voltage PSU2 5V STBY,Lower Non-critical going low ,Asserted,Reading 4.35 < Threshold 4.41 Volts
+240,10/02/16,10:17:35 UTC,Voltage PSU2 5V STBY,Lower Non-critical going low ,Deasserted,Reading 4.72 > Threshold 4.41 Volts
+258,10/03/16,15:28:33 UTC,Voltage PSU2 12V,Lower Non-critical going low ,Asserted,Reading 10.52 < Threshold 10.71 Volts
+270,10/03/16,15:28:40 UTC,Voltage PSU2 12V,Lower Non-critical going low ,Deasserted,Reading 11.40 > Threshold 10.71 Volts
+288,10/10/16,00:25:34 UTC,Voltage PSU2 12V,Lower Non-critical going low ,Deasserted,Reading 11.40 > Threshold 10.71 Volts
+2a0,10/13/16,15:59:48 UTC,Temperature PSU2 Exhaust,Lower Non-critical going low ,Deasserted,Reading 27 > Threshold 5 degrees C
+2b8,10/15/16,08:29:10 UTC,Voltage PSU2 5V STBY,Lower Non-critical going low ,Asserted,Reading 4.35 < Threshold 4.41 Volts
+2d0,10/15/16,08:29:17 UTC,Voltage PSU2 5V STBY,Lower Non-critical going low ,Deasserted,Reading 4.72 > Threshold 4.41 Volts
+2e8,10/21/16,09:52:23 UTC,Voltage PSU2 5V STBY,Lower Non-critical going low ,Asserted,Reading 4.35 < Threshold 4.41 Volts
+300,10/21/16,09:52:30 UTC,Voltage PSU2 5V STBY,Lower Non-critical going low ,Deasserted,Reading 4.72 > Threshold 4.41 Volts
+318,10/23/16,22:03:37 UTC,Voltage PSU2 5V STBY,Lower Non-critical going low ,Deasserted,Reading 4.72 > Threshold 4.41 Volts
+330,11/20/16,09:38:52 UTC,Voltage PSU2 5V STBY,Lower Non-critical going low ,Asserted,Reading 4.35 < Threshold 4.41 Volts
+348,01/14/17,20:06:08 UTC,Voltage PSU2 12V,Lower Non-critical going low ,Deasserted,Reading 11.40 > Threshold 10.71 Volts
+360,01/17/17,05:27:21 UTC,Voltage PSU2 12V,Lower Non-critical going low ,Asserted,Reading 10.46 < Threshold 10.71 Volts
+378,01/17/17,05:27:28 UTC,Voltage PSU2 12V,Lower Non-critical going low ,Deasserted,Reading 11.40 > Threshold 10.71 Volts
+390,01/29/17,19:53:08 UTC,Voltage PSU2 12V,Lower Non-critical going low ,Deasserted,Reading 11.40 > Threshold 10.71 Volts
+3a8,02/26/17,12:30:51 UTC,Voltage PSU2 12V,Lower Non-critical going low ,Asserted,Reading 10.52 < Threshold 10.71 Volts
+3c0,02/27/17,07:12:02 UTC,Voltage PSU2 5V STBY,Lower Non-critical going low ,Asserted,Reading 4.35 < Threshold 4.41 Volts
+3d8,04/01/17,18:35:15 UTC,Voltage PSU2 12V,Lower Non-critical going low ,Deasserted,Reading 11.40 > Threshold 10.71 Volts
+3f0,07/31/20,03:13:37 UTC,Voltage PSU2 12V,Lower Non-critical going low ,Asserted,Reading 10.52 < Threshold 10.71 Volts
+408,07/31/20,03:13:44 UTC,Voltage PSU2 12V,Lower Non-critical going low ,Deasserted,Reading 11.40 > Threshold 10.71 Volts
+420,08/03/20,15:39:00 UTC,Voltage PSU2 5V STBY,Lower Non-critical going low ,Asserted,Reading 4.35 < Threshold 4.41 Volts
+438,08/03/20,15:39:07 UTC,Voltage PSU2 5V STBY,Lower Non-critical going low ,Deasserted,Reading 4.72 > Threshold 4.41 Volts
+450,08/06/20,10:32:21 UTC,Temperature PSU2 Exhaust,Lower Non-critical going low ,Deasserted,Reading 21 > Threshold 5 degrees C
+468,08/06/20,21:54:34 UTC,Voltage PSU2 12V,Lower Non-critical going low ,Asserted,Reading 10.52 < Threshold 10.71 Volts
+480,08/06/20,21:54:41 UTC,Voltage PSU2 12V,Lower Non-critical going low ,Deasserted,Reading 11.40 > Threshold 10.71 Volts
+498,08/12/20,19:08:48 UTC,Voltage PSU2 12V,Lower Non-critical going low ,Deasserted,Reading 11.34 > Threshold 10.71 Volts
+4b0,09/08/20,14:27:31 UTC,Voltage PSU2 12V,Lower Non-critical going low ,Asserted,Reading 10.46 < Threshold 10.71 Volts
+4c8,09/08/20,14:27:38 UTC,Voltage PSU2 12V,Lower Non-critical going low ,Deasserted,Reading 11.40 > Threshold 10.71 Volts
+4e0,09/26/20,14:08:36 UTC,Voltage PSU2 5V STBY,Lower Non-critical going low ,Asserted,Reading 4.35 < Threshold 4.41 Volts
+4f8,09/26/20,14:08:43 UTC,Voltage PSU2 5V STBY,Lower Non-critical going low ,Deasserted,Reading 4.72 > Threshold 4.41 Volts
+510,10/08/20,18:11:50 UTC,Voltage PSU2 5V STBY,Lower Non-critical going low ,Asserted,Reading 4.35 < Threshold 4.41 Volts
+528,10/08/20,18:11:57 UTC,Voltage PSU2 5V STBY,Lower Non-critical going low ,Deasserted,Reading 4.72 > Threshold 4.41 Volts
+540,10/28/20,19:18:37 UTC,Voltage PSU2 12V,Lower Non-critical going low ,Asserted,Reading 10.46 < Threshold 10.71 Volts
+558,10/28/20,19:18:44 UTC,Voltage PSU2 12V,Lower Non-critical going low ,Deasserted,Reading 11.34 > Threshold 10.71 Volts
+570,11/18/20,17:33:40 UTC,Voltage PSU2 12V,Lower Non-critical going low ,Deasserted,Reading 11.40 > Threshold 10.71 Volts
+588,11/20/20,16:49:59 UTC,Temperature PSU2 Exhaust,Lower Non-critical going low ,Deasserted,Reading 21 > Threshold 5 degrees C
+5a0,11/23/20,00:34:14 UTC,Power Supply PS2 Status,Power Supply AC lost,Asserted
+5b8,06/25/20,10:32:42 UTC,Power Supply PS2 Status,Power Supply AC lost,Asserted
+5d0,06/25/20,10:37:50 UTC,Power Supply PS2 Status,Power Supply AC lost,Deasserted
+5e8,06/25/20,11:09:36 UTC,Power Supply PS2 Status,Power Supply AC lost,Asserted
+600,06/25/20,11:12:02 UTC,Power Supply PS2 Status,Power Supply AC lost,Deasserted
+618,07/08/20,06:09:47 UTC,Temperature PSU2 Exhaust,Lower Non-critical going low ,Deasserted,Reading 22 > Threshold 5 degrees C
+630,07/12/20,03:13:12 UTC,Voltage PSU2 5V STBY,Lower Non-critical going low ,Asserted,Reading 4.35 < Threshold 4.41 Volts
+648,07/12/20,03:13:19 UTC,Voltage PSU2 5V STBY,Lower Non-critical going low ,Deasserted,Reading 4.72 > Threshold 4.41 Volts
+660,08/04/20,03:15:05 UTC,Voltage PSU2 12V,Lower Non-critical going low ,Asserted,Reading 10.52 < Threshold 10.71 Volts
+678,08/04/20,03:15:12 UTC,Voltage PSU2 12V,Lower Non-critical going low ,Deasserted,Reading 11.40 > Threshold 10.71 Volts
+690,08/12/20,06:34:54 UTC,Voltage PSU2 5V STBY,Lower Non-critical going low ,Deasserted,Reading 4.72 > Threshold 4.41 Volts
+6a8,08/21/20,04:58:07 UTC,Voltage PSU2 5V STBY,Lower Non-critical going low ,Asserted,Reading 4.35 < Threshold 4.41 Volts
+6c0,08/21/20,04:58:14 UTC,Voltage PSU2 5V STBY,Lower Non-critical going low ,Deasserted,Reading 4.72 > Threshold 4.41 Volts
+6d8,09/30/20,14:27:36 UTC,Voltage PSU2 5V STBY,Lower Non-critical going low ,Asserted,Reading 4.35 < Threshold 4.41 Volts
+6f0,09/30/20,14:27:43 UTC,Voltage PSU2 5V STBY,Lower Non-critical going low ,Deasserted,Reading 4.72 > Threshold 4.41 Volts
+708,10/13/20,17:09:18 UTC,Voltage PSU2 12V,Lower Non-critical going low ,Deasserted,Reading 11.34 > Threshold 10.71 Volts
+720,10/18/20,15:44:08 UTC,Voltage PSU2 5V STBY,Lower Non-critical going low ,Asserted,Reading 4.35 < Threshold 4.41 Volts
+738,10/18/20,15:44:15 UTC,Voltage PSU2 5V STBY,Lower Non-critical going low ,Deasserted,Reading 4.72 > Threshold 4.41 Volts
+750,10/27/20,22:46:29 UTC,Voltage PSU2 12V,Lower Non-critical going low ,Asserted,Reading 10.52 < Threshold 10.71 Volts
+768,10/27/20,22:46:36 UTC,Voltage PSU2 12V,Lower Non-critical going low ,Deasserted,Reading 11.40 > Threshold 10.71 Volts
+780,10/28/20,02:42:40 UTC,Voltage PSU2 12V,Lower Non-critical going low ,Deasserted,Reading 11.40 > Threshold 10.71 Volts
+798,10/28/20,08:34:05 UTC,Voltage PSU2 5V STBY,Lower Non-critical going low ,Asserted,Reading 4.35 < Threshold 4.41 Volts
+7b0,10/28/20,08:34:12 UTC,Voltage PSU2 5V STBY,Lower Non-critical going low ,Deasserted,Reading 4.72 > Threshold 4.41 Volts
+7c8,11/12/20,12:07:07 UTC,Voltage PSU2 12V,Lower Non-critical going low ,Deasserted,Reading 11.40 > Threshold 10.71 Volts
+7e0,11/15/20,03:18:19 UTC,Voltage PSU2 12V,Lower Non-critical going low ,Asserted,Reading 10.52 < Threshold 10.71 Volts
+7f8,11/15/20,03:18:26 UTC,Voltage PSU2 12V,Lower Non-critical going low ,Deasserted,Reading 11.34 > Threshold 10.71 Volts
+810,11/27/20,17:24:29 UTC,Voltage PSU2 12V,Lower Non-critical going low ,Asserted,Reading 10.52 < Threshold 10.71 Volts
+828,11/27/20,17:24:36 UTC,Voltage PSU2 12V,Lower Non-critical going low ,Deasserted,Reading 11.40 > Threshold 10.71 Volts
+840,12/18/20,21:34:06 UTC,Voltage PSU2 5V STBY,Lower Non-critical going low ,Asserted,Reading 4.35 < Threshold 4.41 Volts
+858,12/18/20,21:34:13 UTC,Voltage PSU2 5V STBY,Lower Non-critical going low ,Deasserted,Reading 4.72 > Threshold 4.41 Volts
+870,12/24/20,07:33:30 UTC,Voltage PSU2 12V,Lower Non-critical going low ,Asserted,Reading 10.52 < Threshold 10.71 Volts
+888,12/24/20,07:33:37 UTC,Voltage PSU2 12V,Lower Non-critical going low ,Deasserted,Reading 11.34 > Threshold 10.71 Volts
+8a0,12/25/20,08:31:58 UTC,Voltage PSU2 5V STBY,Lower Non-critical going low ,Asserted,Reading 4.35 < Threshold 4.41 Volts
+8b8,12/25/20,08:32:05 UTC,Voltage PSU2 5V STBY,Lower Non-critical going low ,Deasserted,Reading 4.72 > Threshold 4.41 Volts
+8d0,01/01/21,09:31:52 UTC,Power Supply PS1 Status,Power Supply AC lost,Asserted
+8e8,01/01/21,09:31:58 UTC,Power Supply PS1 Status,Power Supply AC lost,Deasserted
+900,01/04/21,10:59:55 UTC,Voltage PSU2 5V STBY,Lower Non-critical going low ,Asserted,Reading 4.35 < Threshold 4.41 Volts
+918,01/04/21,11:00:02 UTC,Voltage PSU2 5V STBY,Lower Non-critical going low ,Deasserted,Reading 4.72 > Threshold 4.41 Volts
+930,01/07/21,00:16:47 UTC,Temperature PSU2 Exhaust,Lower Non-critical going low ,Deasserted,Reading 21 > Threshold 5 degrees C
+948,01/19/21,10:07:37 UTC,Voltage PSU2 5V STBY,Lower Non-critical going low ,Asserted,Reading 4.35 < Threshold 4.41 Volts
+960,01/19/21,10:07:44 UTC,Voltage PSU2 5V STBY,Lower Non-critical going low ,Deasserted,Reading 4.72 > Threshold 4.41 Volts
+978,01/24/21,03:10:45 UTC,Voltage PSU2 12V,Lower Non-critical going low ,Asserted,Reading 10.52 < Threshold 10.71 Volts
+990,01/24/21,03:10:52 UTC,Voltage PSU2 12V,Lower Non-critical going low ,Deasserted,Reading 11.40 > Threshold 10.71 Volts
+9a8,01/28/21,11:49:12 UTC,Voltage PSU2 12V,Lower Non-critical going low ,Deasserted,Reading 11.40 > Threshold 10.71 Volts
+9c0,02/03/21,07:26:42 UTC,Voltage PSU2 5V STBY,Lower Non-critical going low ,Asserted,Reading 4.35 < Threshold 4.41 Volts
+9d8,02/03/21,07:26:49 UTC,Voltage PSU2 5V STBY,Lower Non-critical going low ,Deasserted,Reading 4.72 > Threshold 4.41 Volts
+9f0,02/18/21,12:24:48 UTC,Voltage PSU2 5V STBY,Lower Non-critical going low ,Asserted,Reading 4.35 < Threshold 4.41 Volts
+a08,02/18/21,12:24:55 UTC,Voltage PSU2 5V STBY,Lower Non-critical going low ,Deasserted,Reading 4.72 > Threshold 4.41 Volts
+a20,04/07/21,14:17:35 UTC,Voltage PSU2 12V,Lower Non-critical going low ,Asserted,Reading 10.52 < Threshold 10.71 Volts
+a38,04/07/21,14:17:42 UTC,Voltage PSU2 12V,Lower Non-critical going low ,Deasserted,Reading 11.40 > Threshold 10.71 Volts
+a50,04/14/21,07:17:22 UTC,Power Supply PS2 Status,Power Supply AC lost,Asserted
+a68,06/30/20,22:55:16 UTC,Voltage PSU2 12V,Lower Non-critical going low ,Deasserted,Reading 11.40 > Threshold 10.71 Volts
+a80,07/25/20,11:15:33 UTC,Power Supply PS2 Status,Presence detected,Asserted
+a98,08/05/20,20:35:06 UTC,Voltage PSU2 12V,Lower Non-critical going low ,Asserted,Reading 10.52 < Threshold 10.71 Volts
+ab0,08/09/20,00:21:57 UTC,Voltage PSU2 12V,Lower Non-critical going low ,Asserted,Reading 10.52 < Threshold 10.71 Volts
+ac8,08/09/20,00:22:04 UTC,Voltage PSU2 12V,Lower Non-critical going low ,Deasserted,Reading 11.40 > Threshold 10.71 Volts
+ae0,08/10/20,07:07:54 UTC,Voltage PSU2 12V,Lower Non-critical going low ,Asserted,Reading 10.52 < Threshold 10.71 Volts
+af8,08/10/20,07:08:01 UTC,Voltage PSU2 12V,Lower Non-critical going low ,Deasserted,Reading 11.40 > Threshold 10.71 Volts
+b10,09/03/20,15:09:57 UTC,Voltage PSU2 12V,Lower Non-critical going low ,Asserted,Reading 10.52 < Threshold 10.71 Volts
+b28,09/03/20,15:10:04 UTC,Voltage PSU2 12V,Lower Non-critical going low ,Deasserted,Reading 11.40 > Threshold 10.71 Volts
+b40,09/06/20,03:02:19 UTC,Voltage PSU2 12V,Lower Non-critical going low ,Asserted,Reading 10.52 < Threshold 10.71 Volts
+b58,09/06/20,03:02:24 UTC,Voltage PSU2 12V,Lower Non-critical going low ,Deasserted,Reading 11.40 > Threshold 10.71 Volts
+b70,09/06/20,11:16:27 UTC,Power Supply PS1 Status,Power Supply AC lost,Asserted
+b88,07/31/20,17:09:20 UTC,Voltage Main 3.3V,Upper Non-critical going high,Asserted,Reading 3.91 > Threshold 3.65 Volts
+ba0,07/31/20,17:09:24 UTC,Voltage Main 3.3V,Upper Non-critical going high,Deasserted,Reading 3.59 < Threshold 3.65 Volts
+bb8,06/25/20,13:30:14 UTC,Voltage PSU2 12V,Lower Non-critical going low ,Asserted,Reading 10.52 < Threshold 10.71 Volts
+bd0,06/25/20,13:30:21 UTC,Voltage PSU2 12V,Lower Non-critical going low ,Deasserted,Reading 11.34 > Threshold 10.71 Volts
+be8,07/08/20,15:54:27 UTC,Voltage PSU2 12V,Lower Non-critical going low ,Asserted,Reading 10.52 < Threshold 10.71 Volts
+c00,07/08/20,15:54:34 UTC,Voltage PSU2 12V,Lower Non-critical going low ,Deasserted,Reading 11.40 > Threshold 10.71 Volts
+c18,07/14/20,05:01:55 UTC,Voltage PSU2 5V STBY,Lower Non-critical going low ,Asserted,Reading 4.35 < Threshold 4.41 Volts
+c30,07/14/20,05:02:02 UTC,Voltage PSU2 5V STBY,Lower Non-critical going low ,Deasserted,Reading 4.72 > Threshold 4.41 Volts
+c48,08/04/20,03:40:01 UTC,Voltage Main 3.3V,Upper Non-critical going high,Asserted,Reading 3.91 > Threshold 3.65 Volts
+c60,08/04/20,03:40:05 UTC,Voltage Main 3.3V,Upper Non-critical going high,Deasserted,Reading 3.59 < Threshold 3.65 Volts
+c78,08/04/20,08:25:16 UTC,Fan PSU1 Fan Out,Lower Non-critical going low ,Deasserted,Reading 5760 > Threshold 1024 RPM
+c90,08/11/20,02:22:25 UTC,Voltage PSU2 12V,Lower Non-critical going low ,Deasserted,Reading 11.34 > Threshold 10.71 Volts
+ca8,08/21/20,04:20:50 UTC,Voltage PSU2 5V STBY,Lower Non-critical going low ,Asserted,Reading 4.35 < Threshold 4.41 Volts
+cc0,08/21/20,04:20:57 UTC,Voltage PSU2 5V STBY,Lower Non-critical going low ,Deasserted,Reading 4.72 > Threshold 4.41 Volts
+cd8,08/29/20,14:42:33 UTC,Voltage PSU2 5V STBY,Lower Non-critical going low ,Deasserted,Reading 4.72 > Threshold 4.41 Volts
+cf0,07/16/20,13:19:57 UTC,Voltage PSU2 5V STBY,Lower Non-critical going low ,Asserted,Reading 4.35 < Threshold 4.41 Volts
+d08,07/16/20,13:20:04 UTC,Voltage PSU2 5V STBY,Lower Non-critical going low ,Deasserted,Reading 4.72 > Threshold 4.41 Volts
+d20,08/22/20,23:01:37 UTC,Voltage PSU2 12V,Lower Non-critical going low ,Asserted,Reading 10.46 < Threshold 10.71 Volts
+d38,08/22/20,23:01:44 UTC,Voltage PSU2 12V,Lower Non-critical going low ,Deasserted,Reading 11.40 > Threshold 10.71 Volts
+d50,08/23/20,13:06:30 UTC,Voltage PSU2 5V STBY,Lower Non-critical going low ,Asserted,Reading 4.35 < Threshold 4.41 Volts
+d68,08/23/20,13:06:37 UTC,Voltage PSU2 5V STBY,Lower Non-critical going low ,Deasserted,Reading 4.72 > Threshold 4.41 Volts
+d80,09/08/20,19:26:39 UTC,Voltage PSU2 5V STBY,Lower Non-critical going low ,Asserted,Reading 4.35 < Threshold 4.41 Volts
+d98,09/08/20,19:26:46 UTC,Voltage PSU2 5V STBY,Lower Non-critical going low ,Deasserted,Reading 4.72 > Threshold 4.41 Volts
+db0,10/02/20,00:07:32 UTC,Voltage PSU2 12V,Lower Non-critical going low ,Asserted,Reading 10.46 < Threshold 10.71 Volts
+dc8,10/02/20,00:07:39 UTC,Voltage PSU2 12V,Lower Non-critical going low ,Deasserted,Reading 11.34 > Threshold 10.71 Volts
+de0,10/05/20,22:53:45 UTC,Voltage PSU2 12V,Lower Non-critical going low ,Deasserted,Reading 11.34 > Threshold 10.71 Volts
+df8,10/09/20,06:59:49 UTC,Voltage PSU2 5V STBY,Lower Non-critical going low ,Asserted,Reading 4.35 < Threshold 4.41 Volts
+e10,10/09/20,06:59:56 UTC,Voltage PSU2 5V STBY,Lower Non-critical going low ,Deasserted,Reading 4.72 > Threshold 4.41 Volts
+e28,10/16/20,23:45:28 UTC,Voltage PSU2 12V,Lower Non-critical going low ,Deasserted,Reading 11.34 > Threshold 10.71 Volts
+e40,11/03/20,15:12:28 UTC,Voltage PSU2 5V STBY,Lower Non-critical going low ,Asserted,Reading 4.35 < Threshold 4.41 Volts
+e58,11/03/20,15:12:35 UTC,Voltage PSU2 5V STBY,Lower Non-critical going low ,Deasserted,Reading 4.72 > Threshold 4.41 Volts
+e70,01/02/21,22:45:36 UTC,Voltage PSU2 5V STBY,Lower Non-critical going low ,Asserted,Reading 4.35 < Threshold 4.41 Volts
+e88,01/02/21,22:45:43 UTC,Voltage PSU2 5V STBY,Lower Non-critical going low ,Deasserted,Reading 4.72 > Threshold 4.41 Volts
+ea0,01/20/21,18:08:59 UTC,Temperature PSU2 Exhaust,Lower Non-critical going low ,Deasserted,Reading 22 > Threshold 5 degrees C
+eb8,02/01/21,03:16:55 UTC,Voltage PSU2 5V STBY,Lower Non-critical going low ,Deasserted,Reading 4.72 > Threshold 4.41 Volts
+ed0,03/06/21,00:57:39 UTC,Voltage PSU2 12V,Lower Non-critical going low ,Asserted,Reading 10.52 < Threshold 10.71 Volts
+ee8,03/06/21,00:57:46 UTC,Voltage PSU2 12V,Lower Non-critical going low ,Deasserted,Reading 11.40 > Threshold 10.71 Volts
+f00,03/07/21,11:08:13 UTC,Voltage PSU2 12V,Lower Non-critical going low ,Deasserted,Reading 11.40 > Threshold 10.71 Volts
+f18,03/17/21,09:11:39 UTC,Voltage PSU2 5V STBY,Lower Non-critical going low ,Asserted,Reading 4.35 < Threshold 4.41 Volts
+f30,03/17/21,09:11:46 UTC,Voltage PSU2 5V STBY,Lower Non-critical going low ,Deasserted,Reading 4.72 > Threshold 4.41 Volts
+f48,04/09/21,14:43:32 UTC,Voltage PSU2 12V,Lower Non-critical going low ,Deasserted,Reading 11.34 > Threshold 10.71 Volts
+f60,04/13/21,14:13:28 UTC,Voltage PSU2 12V,Lower Non-critical going low ,Asserted,Reading 10.52 < Threshold 10.71 Volts
+f78,04/13/21,14:13:35 UTC,Voltage PSU2 12V,Lower Non-critical going low ,Deasserted,Reading 11.40 > Threshold 10.71 Volts
+f90,04/23/21,00:01:17 UTC,Voltage PSU2 12V,Lower Non-critical going low ,Asserted,Reading 10.52 < Threshold 10.71 Volts
+fa8,04/23/21,00:01:24 UTC,Voltage PSU2 12V,Lower Non-critical going low ,Deasserted,Reading 11.40 > Threshold 10.71 Volts
+fc0,05/07/21,04:18:55 UTC,Voltage PSU2 12V,Lower Non-critical going low ,Asserted,Reading 10.52 < Threshold 10.71 Volts
+fd8,05/07/21,04:19:02 UTC,Voltage PSU2 12V,Lower Non-critical going low ,Deasserted,Reading 11.40 > Threshold 10.71 Volts
+ff0,06/10/21,01:00:32 UTC,Voltage PSU2 5V STBY,Lower Non-critical going low ,Asserted,Reading 4.35 < Threshold 4.41 Volts
+1008,06/10/21,01:00:39 UTC,Voltage PSU2 5V STBY,Lower Non-critical going low ,Deasserted,Reading 4.72 > Threshold 4.41 Volts
+1020,06/25/21,06:25:56 UTC,Voltage PSU2 12V,Lower Non-critical going low ,Asserted,Reading 10.52 < Threshold 10.71 Volts
+1038,06/25/21,06:26:01 UTC,Voltage PSU2 12V,Lower Non-critical going low ,Deasserted,Reading 11.40 > Threshold 10.71 Volts
+1050,06/30/21,16:51:50 UTC,Voltage PSU2 12V,Lower Non-critical going low ,Asserted,Reading 10.52 < Threshold 10.71 Volts
+1068,06/30/21,16:51:57 UTC,Voltage PSU2 12V,Lower Non-critical going low ,Deasserted,Reading 11.40 > Threshold 10.71 Volts
+1080,06/25/20,23:22:40 UTC,Voltage PSU2 12V,Lower Non-critical going low ,Asserted,Reading 10.52 < Threshold 10.71 Volts
+1098,06/25/20,23:22:47 UTC,Voltage PSU2 12V,Lower Non-critical going low ,Deasserted,Reading 11.40 > Threshold 10.71 Volts
+10b0,07/24/20,13:55:04 UTC,Voltage PSU2 5V STBY,Lower Non-critical going low ,Asserted,Reading 4.35 < Threshold 4.41 Volts
+10c8,07/24/20,13:55:11 UTC,Voltage PSU2 5V STBY,Lower Non-critical going low ,Deasserted,Reading 4.72 > Threshold 4.41 Volts
+10e0,08/01/20,19:54:58 UTC,Voltage PSU2 5V STBY,Lower Non-critical going low ,Asserted,Reading 4.35 < Threshold 4.41 Volts
+10f8,08/01/20,19:55:05 UTC,Voltage PSU2 5V STBY,Lower Non-critical going low ,Deasserted,Reading 4.72 > Threshold 4.41 Volts
+1110,08/04/20,16:14:16 UTC,Voltage PSU2 5V STBY,Lower Non-critical going low ,Asserted,Reading 4.35 < Threshold 4.41 Volts
+1128,08/04/20,16:14:23 UTC,Voltage PSU2 5V STBY,Lower Non-critical going low ,Deasserted,Reading 4.72 > Threshold 4.41 Volts
+1140,09/07/20,23:20:14 UTC,Voltage PSU2 5V STBY,Lower Non-critical going low ,Asserted,Reading 4.35 < Threshold 4.41 Volts
+1158,09/07/20,23:20:21 UTC,Voltage PSU2 5V STBY,Lower Non-critical going low ,Deasserted,Reading 4.72 > Threshold 4.41 Volts
+1170,10/04/20,22:41:29 UTC,Power Supply PS2 Status,Power Supply AC lost,Asserted
+1188,10/08/20,13:59:17 UTC,Power Supply PS2 Status,Power Supply AC lost,Deasserted
+11a0,10/13/20,07:04:38 UTC,Temperature PSU2 Exhaust,Lower Non-critical going low ,Deasserted,Reading 20 > Threshold 5 degrees C
+11b8,11/02/20,16:01:05 UTC,Voltage PSU2 5V STBY,Lower Non-critical going low ,Asserted,Reading 4.35 < Threshold 4.41 Volts
+11d0,11/02/20,16:01:12 UTC,Voltage PSU2 5V STBY,Lower Non-critical going low ,Deasserted,Reading 4.72 > Threshold 4.41 Volts
+11e8,11/09/20,06:11:06 UTC,Voltage PSU2 12V,Lower Non-critical going low ,Asserted,Reading 10.52 < Threshold 10.71 Volts
+1200,11/09/20,06:11:13 UTC,Voltage PSU2 12V,Lower Non-critical going low ,Deasserted,Reading 11.40 > Threshold 10.71 Volts
+1218,11/18/20,13:35:13 UTC,Voltage PSU2 5V STBY,Lower Non-critical going low ,Asserted,Reading 4.35 < Threshold 4.41 Volts
+1230,11/18/20,13:35:20 UTC,Voltage PSU2 5V STBY,Lower Non-critical going low ,Deasserted,Reading 4.72 > Threshold 4.41 Volts
+1248,11/28/20,08:02:03 UTC,Voltage PSU2 12V,Lower Non-critical going low ,Asserted,Reading 10.52 < Threshold 10.71 Volts
+1260,11/28/20,08:02:10 UTC,Voltage PSU2 12V,Lower Non-critical going low ,Deasserted,Reading 11.40 > Threshold 10.71 Volts
+1278,12/25/20,07:20:55 UTC,Voltage PSU2 5V STBY,Lower Non-critical going low ,Asserted,Reading 4.35 < Threshold 4.41 Volts
+1290,12/25/20,07:21:02 UTC,Voltage PSU2 5V STBY,Lower Non-critical going low ,Deasserted,Reading 4.72 > Threshold 4.41 Volts

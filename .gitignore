@@ -1,0 +1,16 @@
+.build/
+build/
+.DS_Store
+
+# Readings, logs and files from real servers
+captures/
+
+# Apple's Server Monitor.app is not ours to distribute. See README.
+legacy/
+
+# One-off scripts for particular servers
+scripts/check_postfix.command
+scripts/check_xserve.command
+scripts/open_ssh.command
+
+Claude outputs/

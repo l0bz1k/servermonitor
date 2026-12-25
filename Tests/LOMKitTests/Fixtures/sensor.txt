@@ -1,0 +1,77 @@
+ACPI State       | 0x1        | discrete   | 0x0180| na        | na        | na        | na        | na        | na        
+CPU A Power      | 2.000      | Watts      | ok    | na        | na        | na        | na        | na        | na        
+CPU A Core       | 0.976      | Volts      | ok    | na        | na        | 0.672     | 1.480     | na        | na        
+CPU B Power      | na         | Watts      | na    | na        | na        | na        | na        | na        | na        
+CPU B Core       | na         | Volts      | na    | na        | na        | 0.672     | 1.480     | na        | na        
+Fan 1 In         | 5888.000   | RPM        | ok    | na        | na        | 2944.000  | na        | na        | na        
+Fan 1 Out        | 5760.000   | RPM        | ok    | na        | na        | 2944.000  | na        | na        | na        
+Fan 2 In         | 5888.000   | RPM        | ok    | na        | na        | 2944.000  | na        | na        | na        
+Fan 2 Out        | 5760.000   | RPM        | ok    | na        | na        | 2944.000  | na        | na        | na        
+Fan 3 In         | 5888.000   | RPM        | ok    | na        | na        | 2944.000  | na        | na        | na        
+Fan 3 Out        | 5632.000   | RPM        | ok    | na        | na        | 2944.000  | na        | na        | na        
+Fan 4 In         | 5888.000   | RPM        | ok    | na        | na        | 2944.000  | na        | na        | na        
+Fan 4 Out        | 5760.000   | RPM        | ok    | na        | na        | 2944.000  | na        | na        | na        
+CPU A DIMM Pwr   | 1.000      | Watts      | ok    | na        | na        | na        | na        | na        | na        
+CPU B DIMM Pwr   | na         | Watts      | na    | na        | na        | na        | na        | na        | na        
+DIMM VRM Input   | 12.159     | Volts      | ok    | na        | na        | 10.773    | 13.230    | na        | na        
+Fan 5 In         | 5888.000   | RPM        | ok    | na        | na        | 2944.000  | na        | na        | na        
+Fan 5 Out        | 5760.000   | RPM        | ok    | na        | na        | 2944.000  | na        | na        | na        
+Fan 6 In         | 6016.000   | RPM        | ok    | na        | na        | 2944.000  | na        | na        | na        
+Fan 6 Out        | 5760.000   | RPM        | ok    | na        | na        | 2944.000  | na        | na        | na        
+Fan 7 In         | 5888.000   | RPM        | ok    | na        | na        | 2944.000  | na        | na        | na        
+Fan 7 Out        | 5760.000   | RPM        | ok    | na        | na        | 2944.000  | na        | na        | na        
+DIMM Slot A4     | 24.000     | degrees C  | ok    | na        | na        | 5.000     | 90.000    | na        | na        
+DIMM Slot A1     | 24.000     | degrees C  | ok    | na        | na        | 5.000     | 90.000    | na        | na        
+DIMM Slot A5     | 23.000     | degrees C  | ok    | na        | na        | 5.000     | 90.000    | na        | na        
+DIMM Slot A2     | 24.000     | degrees C  | ok    | na        | na        | 5.000     | 90.000    | na        | na        
+DIMM Slot A6     | 24.000     | degrees C  | ok    | na        | na        | 5.000     | 90.000    | na        | na        
+DIMM Slot A3     | 24.000     | degrees C  | ok    | na        | na        | 5.000     | 90.000    | na        | na        
+DIMM Slot B4     | na         | degrees C  | na    | na        | na        | 5.000     | 90.000    | na        | na        
+DIMM Slot B1     | na         | degrees C  | na    | na        | na        | 5.000     | 90.000    | na        | na        
+DIMM Slot B5     | na         | degrees C  | na    | na        | na        | 5.000     | 90.000    | na        | na        
+DIMM Slot B2     | na         | degrees C  | na    | na        | na        | 5.000     | 90.000    | na        | na        
+DIMM Slot B6     | na         | degrees C  | na    | na        | na        | 5.000     | 90.000    | na        | na        
+DIMM Slot B3     | na         | degrees C  | na    | na        | na        | 5.000     | 90.000    | na        | na        
+PSU1 Exhaust     | 26.000     | degrees C  | ok    | na        | na        | 5.000     | 95.000    | na        | na        
+PSU2 Exhaust     | 27.000     | degrees C  | ok    | na        | na        | 5.000     | 95.000    | na        | na        
+PCIe Slot 1      | 29.000     | degrees C  | ok    | na        | na        | 5.000     | 70.000    | na        | na        
+PCIe Slot 2      | 36.000     | degrees C  | ok    | na        | na        | 5.000     | 70.000    | na        | na        
+IOH HS           | 45.000     | degrees C  | ok    | na        | na        | 5.000     | 90.000    | na        | na        
+CPU A HS         | 27.000     | degrees C  | ok    | na        | na        | 5.000     | 80.000    | na        | na        
+CPU B HS         | na         | degrees C  | na    | na        | na        | 5.000     | 80.000    | na        | na        
+R Chunnel In     | 19.000     | degrees C  | ok    | na        | na        | na        | na        | na        | na        
+L Chunnel In     | 19.000     | degrees C  | ok    | na        | na        | na        | na        | na        | na        
+STBY 3.3V        | 3.276      | Volts      | ok    | na        | na        | 2.961     | 3.654     | na        | na        
+Main 3.3V        | 3.276      | Volts      | ok    | na        | na        | 2.961     | 3.654     | na        | na        
+Main 12V         | 12.159     | Volts      | ok    | na        | na        | 10.773    | 13.230    | na        | na        
+IOH Power        | 11.000     | Watts      | ok    | na        | na        | na        | na        | na        | na        
+PCIe Slot 1 Pwr  | 6.000      | Watts      | ok    | na        | na        | na        | na        | na        | na        
+PCIe Slot 2 Pwr  | 6.000      | Watts      | ok    | na        | na        | na        | na        | na        | na        
+PSU2 Fan Out     | 6656.000   | RPM        | ok    | na        | na        | 1024.000  | 18048.000 | na        | na        
+PSU2 Fan In      | 6656.000   | RPM        | ok    | na        | na        | 1024.000  | 18048.000 | na        | na        
+PSU1 Fan Out     | 6656.000   | RPM        | ok    | na        | na        | 1024.000  | 18048.000 | na        | na        
+PSU1 Fan In      | 6528.000   | RPM        | ok    | na        | na        | 1024.000  | 18048.000 | na        | na        
+PSU2 5V STBY     | 5.103      | Volts      | ok    | na        | na        | 4.410     | 5.607     | na        | na        
+PSU2 12V         | 12.285     | Volts      | ok    | na        | na        | 10.710    | 13.293    | na        | na        
+PSU2 12V Pwr     | 44.000     | Watts      | ok    | na        | na        | na        | na        | na        | na        
+PSU1 5V STBY     | 5.040      | Volts      | ok    | na        | na        | 4.410     | 5.607     | na        | na        
+PSU1 12V         | 12.348     | Volts      | ok    | na        | na        | 10.710    | 13.293    | na        | na        
+PSU1 12V Pwr     | 40.000     | Watts      | ok    | na        | na        | na        | na        | na        | na        
+Est Input Power  | 144.000    | Watts      | ok    | na        | na        | na        | na        | na        | na        
+CPU A IO Power   | 12.000     | Watts      | ok    | na        | na        | na        | na        | na        | na        
+CPU B IO Power   | na         | Watts      | na    | na        | na        | na        | na        | na        | na        
+GPU Power        | 3.000      | Watts      | ok    | na        | na        | na        | na        | na        | na        
+RAID Core        | na         | degrees C  | na    | na        | na        | 5.000     | 105.000   | na        | na        
+CPU A IO         | 1.128      | Volts      | ok    | na        | na        | 0.936     | 1.336     | na        | na        
+CPU B IO         | na         | Volts      | na    | na        | na        | 0.936     | 1.336     | na        | na        
+Main 5V          | 4.977      | Volts      | ok    | na        | na        | 4.473     | 5.481     | na        | na        
+CPU A Memory     | 1.560      | Volts      | ok    | na        | na        | 1.344     | 1.648     | na        | na        
+CPU B Memory     | na         | Volts      | na    | na        | na        | 1.344     | 1.648     | na        | na        
+GPU Core         | 50.000     | degrees C  | ok    | na        | na        | 5.000     | 105.000   | na        | na        
+DriveStat        | 0x0        | discrete   | 0x0080| na        | na        | na        | na        | na        | na        
+NetStat          | 0x0        | discrete   | 0x0080| na        | na        | na        | na        | na        | na        
+MemStat          | 0x0        | discrete   | 0x0080| na        | na        | na        | na        | na        | na        
+Physical Scrty   | 0x0        | discrete   | 0x0080| na        | na        | na        | na        | na        | na        
+Platform Scrty   | 0x0        | discrete   | 0x0080| na        | na        | na        | na        | na        | na        
+PS1 Status       | 0x1        | discrete   | 0x0180| na        | na        | na        | na        | na        | na        
+PS2 Status       | 0x1        | discrete   | 0x0180| na        | na        | na        | na        | na        | na        
