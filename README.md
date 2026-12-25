@@ -68,4 +68,4 @@ Passwords are stored in your keychain. The optional diagnostics file contains co
 
 This is an independent project. It is not made, approved or supported by Apple. Apple, Mac, macOS and Xserve are trademarks of Apple Inc.
 The repository contains no files from Apple's program. If you own a copy, put it at `legacy/Server Monitor.app` and run `./scripts/build.sh --original` to get its icons and texts, for your own use only: do not pass that build on.
-The original was part of Apple's Server Admin Tools; look for them at [support.apple.com/downloads](https://support.apple.com/downloads).
+The original was part of Apple's Server Admin Tools; [this Apple article](https://support.apple.com/en-us/101286) says where to get them.

@@ -68,4 +68,4 @@ Apple её не проверяла, поэтому в первый раз macOS 
 
 Это независимый проект. Apple его не создавала, не одобряла и не поддерживает. Apple, Mac, macOS и Xserve — товарные знаки Apple Inc.
 Файлов программы Apple в репозитории нет. Если у вас есть её копия, положите её в `legacy/Server Monitor.app` и выполните `./scripts/build.sh --original`: сборка возьмёт из неё иконки и тексты. Такая сборка только для себя, передавать её другим нельзя.
-Оригинал входил в Server Admin Tools от Apple; ищите их на [support.apple.com/downloads](https://support.apple.com/downloads).
+Оригинал входил в Server Admin Tools от Apple; где их взять, написано в [статье Apple](https://support.apple.com/en-us/101286).
