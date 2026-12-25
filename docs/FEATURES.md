@@ -101,6 +101,7 @@ Import and Merge read text lines (address, user name, interval) and files saved 
 ## Differences from the original
 
 - Its own icons and texts. `scripts/build.sh --original` takes them from your own copy of Apple's program, for your use only.
+- It can update itself from GitHub (`GET /repos/l0bz1k/servermonitor/releases/latest`). It waits while a dialog is open or a server is being switched.
 - The app sends no mail by itself; the LOM does.
 - Server names come from DNS if the LOM has none.
 - A server that does not answer a short question is skipped at once, so that it does not hold up the others.

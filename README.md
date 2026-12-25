@@ -37,7 +37,12 @@ To build it yourself you need Xcode:
     cd servermonitor
     ./scripts/build.sh          # the result is in build/
 
-After each new build macOS asks once for access to the saved passwords. They are all in one keychain item; click Always Allow.
+### Updates
+
+**Server Monitor > Update Automatically at Launch** is off until you choose it. With it, the app looks for a new version on GitHub every time it starts, downloads it, puts it in place and opens again. **Check for Updates…** does the same when you ask, and lets you decide.
+The app compares the download with the SHA-256 that GitHub publishes and checks its signature, name and version before it replaces anything. It contacts GitHub only for this and sends nothing about you or your servers.
+
+After each new version macOS asks once for access to the saved passwords. They are all in one keychain item; click Always Allow.
 
 ## Using it
 

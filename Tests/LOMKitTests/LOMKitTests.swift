@@ -16,6 +16,62 @@ final class LOMKitTests: XCTestCase {
         r.removeAll { $0.request == q }; r.append(RawReply(request: q, data: d, completionCode: d == nil ? 0xCB : 0))
     }
 
+    func testVersions() {
+        for (a, b) in [("0.10", "0.9"), ("1", "0.99"), ("0.10.1", "0.10"), ("1.0", "0.11")] { XCTAssertTrue(Updater.isNewer(a, than: b)); XCTAssertFalse(Updater.isNewer(b, than: a)) }
+        for (a, b) in [("0.10", "0.10"), ("0.10.0", "0.10"), ("1.0-beta", "0.9"), ("", "0.9"), ("9..1", "0.9")] { XCTAssertFalse(Updater.isNewer(a, than: b), a) }
+    }
+    func testReleaseOfGitHub() throws {
+        func answer(_ url: String, _ digest: String) -> Data { Data(#"{"tag_name":"v0.12","body":"News","assets":[{"name":"a.txt","browser_download_url":"https://x/a"},{"name":"S.zip","browser_download_url":"\#(url)","digest":\#(digest)}]}"#.utf8) }
+        let h = String(repeating: "ab", count: 32), u = Updater()
+        XCTAssertEqual(try u.parse(answer("https://x/S.zip", "\"sha256:\(h)\"")), Release(version: "0.12", notes: "News", sha256: h, url: URL(string: "https://x/S.zip")!))
+        XCTAssertThrowsError(try u.parse(answer("http://x/S.zip", "\"sha256:\(h)\"")))
+        XCTAssertThrowsError(try u.parse(answer("https://x/S.zip", "null")))
+        XCTAssertThrowsError(try u.parse(Data("{}".utf8)))
+    }
+    /// The whole way with a small program that is made here, and the ways it must fail.
+    func testUpdateReplacesProgram() throws {
+        let f = FileManager.default, dir = f.temporaryDirectory.appendingPathComponent("update-\(UUID().uuidString)")
+        defer { try? f.removeItem(at: dir) }
+        func sh(_ c: String) throws { let p = Process(); p.executableURL = URL(fileURLWithPath: "/bin/sh"); p.arguments = ["-ec", c]; p.currentDirectoryURL = dir; p.standardError = FileHandle.nullDevice; try p.run(); p.waitUntilExit(); XCTAssertEqual(p.terminationStatus, 0, c) }
+        func make(_ path: String, _ version: String, id: String = "x.y", system: String = "11.0") throws {
+            let c = dir.appendingPathComponent(path + "/Contents")
+            try f.createDirectory(at: c.appendingPathComponent("MacOS"), withIntermediateDirectories: true)
+            try f.copyItem(atPath: "/usr/bin/true", toPath: c.path + "/MacOS/t")
+            NSDictionary(dictionary: ["CFBundleIdentifier": id, "CFBundleExecutable": "t", "CFBundlePackageType": "APPL", "CFBundleShortVersionString": version, "LSMinimumSystemVersion": system]).write(to: c.appendingPathComponent("Info.plist"), atomically: true)
+            try sh("codesign --force --sign - '\(path)'")
+        }
+        func offer(_ version: String, _ change: String = ":", id: String = "x.y", system: String = "11.0", hash: String? = nil) throws -> (Updater, Release) {
+            try sh("rm -rf n S.zip"); try make("n/A.app", version, id: id, system: system)
+            try sh("\(change); ditto -c -k --keepParent n/A.app S.zip; shasum -a 256 S.zip | cut -c1-64 > hash")
+            let h = try hash ?? String(contentsOf: dir.appendingPathComponent("hash"), encoding: .utf8).trimmingCharacters(in: .whitespacesAndNewlines), feed = dir.appendingPathComponent("feed")
+            try Data(#"{"tag_name":"v2.0","assets":[{"name":"S.zip","browser_download_url":"\#(dir.appendingPathComponent("S.zip").absoluteString)","digest":"sha256:\#(h)"}]}"#.utf8).write(to: feed)
+            let u = Updater(feed: feed)
+            return (u, try u.latest())
+        }
+        try f.createDirectory(at: dir, withIntermediateDirectories: true)
+        try make("My Name.app", "1.0")
+        let app = dir.appendingPathComponent("My Name.app")
+        func version() -> String? { NSDictionary(contentsOf: app.appendingPathComponent("Contents/Info.plist"))?["CFBundleShortVersionString"] as? String }
+        for (what, o) in [("damaged", try offer("2.0", hash: String(repeating: "00", count: 32)))] { XCTAssertThrowsError(try o.0.prepare(o.1, for: app), what) { XCTAssertTrue($0.localizedDescription.contains("damaged")) } }
+        for (part, make) in [("another program", { try offer("2.0", id: "x.z") }), ("not version", { try offer("1.5") }), ("needs macOS", { try offer("2.0", system: "99.0") }),
+                             ("signature", { try offer("2.0", "echo x >> n/A.app/Contents/MacOS/t") }), ("signature", { try offer("2.0", "codesign --remove-signature n/A.app") })] as [(String, () throws -> (Updater, Release))] {
+            let (u, r) = try make()
+            XCTAssertThrowsError(try u.prepare(r, for: app), part) { XCTAssertTrue($0.localizedDescription.contains(part), "\(part): \($0.localizedDescription)") }
+            XCTAssertEqual(version(), "1.0")
+        }
+        let (u, r) = try offer("2.0")
+        let new = try u.prepare(r, for: app)
+        XCTAssertEqual(version(), "1.0")
+        try Updater.install(new, over: app)
+        XCTAssertEqual(version(), "2.0")
+        XCTAssertFalse(f.fileExists(atPath: new.path))
+        try sh("codesign --verify --strict 'My Name.app'")
+        try sh("chmod a-w 'My Name.app'")
+        XCTAssertThrowsError(try Updater.checkPlace(app))
+        try sh("chmod u+w 'My Name.app'")
+        XCTAssertThrowsError(try Updater.checkPlace(URL(fileURLWithPath: "/private/var/folders/x/AppTranslocation/y/d/A.app")))
+    }
+
     func testThresholdsMatchIpmitool() throws {
         // sensor.txt: `ipmitool sensor` of the same machine. Columns 7 and 8 are lower and upper non-critical.
         let recs = try records()

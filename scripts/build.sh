@@ -37,7 +37,7 @@ cat > "$APP/Contents/Info.plist" <<P
 <key>CFBundleIdentifier</key><string>local.servermonitor2027</string>
 <key>CFBundleName</key><string>Server Monitor 2027</string>
 <key>CFBundlePackageType</key><string>APPL</string>
-<key>CFBundleShortVersionString</key><string>0.10</string>
+<key>CFBundleShortVersionString</key><string>${VERSION:-0.11}</string>
 <key>CFBundleVersion</key><string>1</string>
 <key>CFBundleIconFile</key><string>AppIcon.icns</string>
 <key>LSMinimumSystemVersion</key><string>11.0</string>

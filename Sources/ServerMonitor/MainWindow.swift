@@ -747,15 +747,26 @@ final class MainController: NSObject, NSTableViewDataSource, NSTableViewDelegate
 
     // MARK: Toolbar
 
+    private static let toolImages = ["Add": "additem", "Edit": "edititem", "Delete": "deleteitem", "Export": "exportitems", "Import": "importitems", "Merge": "mergeitems"]
+    private func toolImage(_ id: NSToolbarItem.Identifier) -> NSImage? { Self.toolImages[id.rawValue].flatMap { Assets.image($0 + ".png") } }
+    func reloadImages() {
+        Assets.forgetImages()
+        window.toolbar?.items.forEach { if let i = toolImage($0.itemIdentifier) { $0.image = i } }
+        refresh()
+        table.reloadData(); reloadList()
+    }
+    /// No dialog is open and no server is in the middle of something.
+    var isIdle: Bool { window.attachedSheet == nil && NSApp.modalWindow == nil && !monitor.servers.contains { $0.isFetchingReport || $0.transition != nil } }
+
     func toolbarAllowedItemIdentifiers(_ t: NSToolbar) -> [NSToolbarItem.Identifier] { ["Add", "Edit", "Delete", "Export", "Import", "Merge", "Search"].map { .init($0) } + [.flexibleSpace, .space] }
     func toolbarDefaultItemIdentifiers(_ t: NSToolbar) -> [NSToolbarItem.Identifier] { [.init("Add"), .init("Edit"), .init("Delete"), .flexibleSpace, .init("Search")] }
     func toolbar(_ t: NSToolbar, itemForItemIdentifier id: NSToolbarItem.Identifier, willBeInsertedIntoToolbar f: Bool) -> NSToolbarItem? {
         let i = NSToolbarItem(itemIdentifier: id)
-        let k: [String: (String, String, Selector)] = ["Add": ("ADD-ITEM-TOOL", "additem", #selector(addServer)), "Edit": ("EDIT-ITEM-TOOL", "edititem", #selector(editServer)),
-            "Delete": ("DELETE-ITEM-TOOL", "deleteitem", #selector(deleteServers)), "Export": ("EXPORT-ITEMS-TOOL", "exportitems", #selector(exportServers)),
-            "Import": ("IMPORT-ITEMS-TOOL", "importitems", #selector(importServers)), "Merge": ("MERGE-ITEMS-TOOL", "mergeitems", #selector(mergeServers))]
-        if let (l, img, a) = k[id.rawValue] {
-            i.label = Assets.loc(l); i.paletteLabel = i.label; i.image = Assets.image(img + ".png"); i.target = self; i.action = a
+        let k: [String: (String, Selector)] = ["Add": ("ADD-ITEM-TOOL", #selector(addServer)), "Edit": ("EDIT-ITEM-TOOL", #selector(editServer)),
+            "Delete": ("DELETE-ITEM-TOOL", #selector(deleteServers)), "Export": ("EXPORT-ITEMS-TOOL", #selector(exportServers)),
+            "Import": ("IMPORT-ITEMS-TOOL", #selector(importServers)), "Merge": ("MERGE-ITEMS-TOOL", #selector(mergeServers))]
+        if let (l, a) = k[id.rawValue] {
+            i.label = Assets.loc(l); i.paletteLabel = i.label; i.image = toolImage(id); i.target = self; i.action = a
         } else {
             i.label = Assets.loc("SEARCH-ITEMS-TOOL"); i.paletteLabel = i.label
             search.target = self; search.action = #selector(searchChanged)

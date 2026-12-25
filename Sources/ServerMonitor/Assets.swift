@@ -25,10 +25,11 @@ enum Assets {
     }
     static func image(_ n: String) -> NSImage? {
         if let i = images[n] { return i }
-        let i = NSImage(contentsOf: root.appendingPathComponent("Original/\(n)")) ?? Drawing.image(n)
+        let i = OriginalIcons.image(n) ?? NSImage(contentsOf: root.appendingPathComponent("Original/\(n)")) ?? Drawing.image(n)
         images[n] = i
         return i
     }
+    static func forgetImages() { images = [:] }
     static func blob(_ h: Health) -> NSImage? { image(["green.png", "amber.png", "red.png"][h.rawValue]) }
     static func icon(_ t: StatusType) -> NSImage? {
         let n: [StatusType: String] = [.memory: "memory", .drives: "hd", .power: "power", .network: "network",

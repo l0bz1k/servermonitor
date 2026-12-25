@@ -3,6 +3,7 @@ import LOMKit
 
 final class AppDelegate: NSObject, NSApplicationDelegate {
     var controller: MainController!
+    private var updates: Updates!, icons: OriginalIcons?
     let options: Options
     init(_ o: Options) { options = o }
 
@@ -62,10 +63,14 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
             }
         }
         controller = MainController(monitor: monitor)
-        NSApp.mainMenu = makeMenu(controller)
+        updates = Updates(controller, feed: options.updateFeed)
+        OriginalIcons.isAllowed = options.snapshotDirectory == nil
+        NSApp.mainMenu = makeMenu(controller, updates)
         monitor.start()
         controller.window.makeKeyAndOrderFront(nil)
         NSApp.activate(ignoringOtherApps: true)
+        if options.snapshotDirectory == nil { icons = OriginalIcons(controller) }
+        if !monitor.isMock || options.updateFeed != nil { updates.start() }
         if let d = options.snapshotDirectory { Snapshots.run(controller, monitor, URL(fileURLWithPath: d)) }
     }
     func applicationShouldHandleReopen(_ s: NSApplication, hasVisibleWindows f: Bool) -> Bool { if !f { controller.window.makeKeyAndOrderFront(nil) }; return true }
@@ -83,7 +88,7 @@ final class Unreachable: LOMBackend {
     func askServer(_ c: Credentials, _ request: [UInt8]) throws -> Bool { throw LOMError.unreachable }
 }
 
-func makeMenu(_ c: MainController) -> NSMenu {
+func makeMenu(_ c: MainController, _ updates: Updates) -> NSMenu {
     let main = NSMenu()
     func menu(_ t: String, _ items: [(String, Selector?, String, AnyObject?)]) {
         let m = NSMenu(title: t)
@@ -98,7 +103,8 @@ func makeMenu(_ c: MainController) -> NSMenu {
         main.addItem(i)
         if t == "Window" { NSApp.windowsMenu = m }
     }
-    menu("Server Monitor", [("About Server Monitor", #selector(MainController.about), "", c), ("-", nil, "", nil),
+    menu("Server Monitor", [("About Server Monitor", #selector(MainController.about), "", c), ("Check for Updates…", #selector(Updates.check), "", updates),
+        ("Update Automatically at Launch", #selector(Updates.toggleAtLaunch), "", updates), ("-", nil, "", nil),
         ("Hide Server Monitor", #selector(NSApplication.hide(_:)), "h", nil), ("Hide Others", #selector(NSApplication.hideOtherApplications(_:)), "", nil),
         ("Show All", #selector(NSApplication.unhideAllApplications(_:)), "", nil), ("-", nil, "", nil), ("Quit Server Monitor", #selector(NSApplication.terminate(_:)), "q", nil)])
     menu("File", [("Show Window", #selector(NSWindow.makeKeyAndOrderFront(_:)), "o", c.window), ("-", nil, "", nil), ("Close Window", #selector(NSWindow.performClose(_:)), "w", nil),
@@ -119,6 +125,8 @@ func makeMenu(_ c: MainController) -> NSMenu {
 struct Options {
     var mock = false, diagnostics = false
     var snapshotDirectory: String?
+    /// A file like the answer of GitHub, to try out an update without publishing one.
+    var updateFeed: URL?
     /// User name, then addresses.
     var live: [String] = []
 }
@@ -248,6 +256,7 @@ if args.first == "--read-list", args.count == 2 {
 var options = Options()
 options.mock = args.contains("--mock")
 options.diagnostics = args.contains("--diagnostics")
+if let i = args.firstIndex(of: "--update-feed"), i + 1 < args.count { options.updateFeed = URL(fileURLWithPath: args[i + 1]) }
 if let i = args.firstIndex(of: "--live") { options.live = args[(i + 1)...].prefix { !$0.hasPrefix("--") } }
 if options.mock || !options.live.isEmpty, let i = args.firstIndex(of: "--snapshot"), i + 1 < args.count { options.snapshotDirectory = args[i + 1] }
 let app = NSApplication.shared
